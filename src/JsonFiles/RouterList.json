@@ -1,0 +1,66 @@
+[
+
+  {
+    "MenuName": "Dashboard",
+    "MenuICon": "mdi-view-dashboard",
+    "MenuRoute": "/Dashboard",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "User Management",
+    "MenuICon": "mdi-account-multiple",
+    "MenuRoute": "/UserManagement",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "Gamers",
+    "MenuICon": "mdi-headset",
+    "MenuRoute": "/Gamers",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "Centers",
+    "MenuICon": "mdi-database",
+    "MenuRoute": "/Centers",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "Locations",
+    "MenuICon": "mdi-map-marker",
+    "MenuRoute": "/Locations",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "Devices",
+    "MenuICon": "mdi-monitor-cellphone-star",
+    "MenuRoute": "/Devices",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "Games",
+    "MenuICon": "mdi-nintendo-game-boy",
+    "MenuRoute": "/Games",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "Bookings",
+    "MenuICon": "mdi-calendar-check",
+    "MenuRoute": "/Bookings",
+    "has_child_routes": false,
+    "isSelected": false
+  },
+  {
+    "MenuName": "Filters",
+    "MenuICon": "mdi-filter",
+    "MenuRoute": "/Filters",
+    "has_child_routes": false,
+    "isSelected": false
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-gamehub-dev-402e8-authRole",
+      "UnauthRoleArn": "arn:aws:iam::626635409584:role/amplify-gamehub-dev-402e8-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::626635409584:role/amplify-gamehub-dev-402e8-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-gamehub-dev-402e8-deployment",
+      "UnauthRoleName": "amplify-gamehub-dev-402e8-unauthRole",
+      "StackName": "amplify-gamehub-dev-402e8",
+      "StackId": "arn:aws:cloudformation:ap-south-1:626635409584:stack/amplify-gamehub-dev-402e8/2fb83260-da0f-11ef-bc0f-028d33797195",
+      "AmplifyAppId": "dys8helv3cfcl"
+    }
+  },
+  "gamehub": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-gamehub-gamehub-897a9-authRole",
+      "UnauthRoleArn": "arn:aws:iam::626635409584:role/amplify-gamehub-gamehub-897a9-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::626635409584:role/amplify-gamehub-gamehub-897a9-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-gamehub-gamehub-897a9-deployment",
+      "UnauthRoleName": "amplify-gamehub-gamehub-897a9-unauthRole",
+      "StackName": "amplify-gamehub-gamehub-897a9",
+      "StackId": "arn:aws:cloudformation:ap-south-1:626635409584:stack/amplify-gamehub-gamehub-897a9/66646ee0-da33-11ef-8569-0279f6a88953",
+      "AmplifyAppId": "dys8helv3cfcl"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+projects:
+  GamHubAppsync:
+    schemaPath: src/graphql/schema.json
+    includes:
+      - src/graphql/**/*.js
+    excludes:
+      - ./amplify/**
+    extensions:
+      amplify:
+        codeGenTarget: javascript
+        generatedFileName: ''
+        docsFilePath: src/graphql
+        region: ap-south-1
+        apiId: kr6zsghzmjf3roc65t4h3xpfpa
+        maxDepth: 7
+extensions:
+  amplify:
+    version: 3
